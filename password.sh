@@ -3,7 +3,7 @@ echo -n "Enter password: "
 read password
 
 if [[ -z "$password" ]]; then
-    echo "Weak"
+    echo "enter a password."
     exit 0
 fi
 
