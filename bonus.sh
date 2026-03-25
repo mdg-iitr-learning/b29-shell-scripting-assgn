@@ -1,5 +1,6 @@
 #!/bin/bash
 readarray -t cmplist < <(df -h | grep '^/dev/' | grep -v '/boot/efi$' | awk '{print $5}' | sed 's/%//')
+readarray -t cmpname < <(df -h | grep '^/dev/' | grep -v '/boot/efi$' | awk '{print $6}' | sed 's/%//')
 
 usage(){
 	echo "Usage: $0 [-h] [-c <threshold>] [-d]"
@@ -7,9 +8,9 @@ usage(){
 }
 
 compare(){
-	for i in "${cmplist[@]}"; do
-		if [ "$i" -gt "$1" ]; then
-			echo "WARNING: Disk usage exceeded threshold"
+	for i in "${!cmplist[@]}"; do
+		if [ "${cmplist[$i]}" -gt "$1" ]; then
+			echo "WARNING: ${cmpname[$i]} (${cmplist[$i]}%) has exceeded disk usage threshold ($1%)!"
 		fi
 	done
 }
