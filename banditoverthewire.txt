@@ -1,0 +1,34 @@
+
+Level1 - ZjLjTmM6FvvyRnrb2rfNWOZOTa6ip5If - 
+Level2 - 263JGJPfgU6LtdEvgfWU1XP5yac29mFx - 
+Level3 -MNk8KNH3Usiio41PRUEoDFPqfxLPlSmx - 
+Level4 -2WmrDFRmJIq3IPxneAaMGhap0pFhF3NJ - 
+Level5 - 4oQYVPkxZOOEOO5pTW81FB8j8lxXGUQw - 
+Level6 - HWasnPhtq9AVKe0dmk45nxy20cvUa6EG - 
+Level7 - morbNTDkSW6jIlUc0ymOdMaLnOlFVAaj - 
+Level8 - dfwvzFQi4mU0wfNbFOe9RoWskMLg7eEc - till 8 was easy based on very standard commands
+Level9 - 4CKMh1JI91bUIZZPXDqGanal4xvAg0JM - sort command used after that uniq command 
+Level10 - FGUW5ilLVJrxX9kMYMmlN4MgbpfMiqey - strings
+Level11 - dtR173fZKb0RRsDFSGsg2RWnpNVj3qRr - base64
+Level12 - 7x16WNeHIi5YkIhWsfFIqoognUTyj9Q4 - 'A-Za-z' command (very wierd application took some help)
+Level13 -FO5dwFsc0cbaIiH0h8J2eUks2vdTDwAnl - repetition of decompressing 
+Level14 -MU4VWeTyJk8ROof1qqmcBPaLh7lDCPvS -  ssh key based
+Level15- 8xCjnmgoKbGLhHFAZlGE5Tmu4M2tKJQo - used nc to pass to localhost server
+Level16 -kSkvUpMQ7lBYyCM4GBPvCvT1BfWRy0Dx - used openssl to conncent on the port required 
+Level17 - BMIOFKM7CRSLI97voLp3TD80NAq5exxk - nmap scan through openssl (used quiet flag was stuck in this quiet part where i took some help)
+Level18 - x2gLTTjFwMOhQ8oWNbMN362QKxfRqGlO - 
+Level19 - cGWpMaKXVwDUNgPAVJbWYuGHVn9zl3j8 - just use cat command on etc/...bandit20
+Level20 - 0qXahG8ZjOVMN9Ghs7iOWsCfZyXOUbYO - suconnect based 
+Level21 - EeoULMCra2q0dSkYj561DX7s1CpBuOBt - cat the file for which cron runs in a temp directory 
+Level22 - tRae0UfB9v0UzbCdn9cY0gQnds9GF58Q - 
+Level23 - 0Zf11ioIjMVN551jX3CmStKLYqjk54Ga - bash script based in this one needed to write a bash script which makes a file in which the password is stored as there is a job running the writes the password 
+Level24 - gb8KRRCsshuZXI0tUuR6ypOFjiZbf3G8 - brute force through all the ports till we reach one that is lisenting
+Level25 - iCi86ttT4KSNe1armKiwbQNmB3YJP3q4
+Level26 - (no password)
+Level27 - upsNCc7vzaRDx6oZC6GiR6ERwe1MowGB
+Level28 - Yz9IpL0sBcCeuG7m9uQFt8ZNpS4HZRcN
+Level29 - 4pT1t5DENaYuqnqvadYs1oE4QLCdjmJ7
+Level30 - qp30ex3VLz5MDG1n91YowTv4Q8l7CDZL
+Level31 - fb5S2xb7bRyFmAvQYQGEqsbhVyJqhnDy
+Level32 - 3O9RfhqyAlVBEZpVb6LYStshZoqoSx5K
+Level33 - tQdtbs5D5i2vJwkO8mEyYEyTL8izoeJ0
