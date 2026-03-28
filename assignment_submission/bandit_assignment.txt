@@ -1,0 +1,251 @@
+bandit assignment 
+
+
+bandit0
+
+
+
+0 -->1
+ls to check what all files are there and then cat to readd the file 
+The password you are looking for is: ZjLjTmM6FvvyRnrb2rfNWOZOTa6ip5If
+
+
+
+1-->2
+ls  then the file then cat with ./ first done with ""
+263JGJPfgU6LtdEvgfWU1XP5yac29mFx
+
+
+2-->3
+ls then "filesaname " then cat 
+
+MNk8KNH3Usiio41PRUEoDFPqfxLPlSmx
+
+
+3-->4
+ls  then cd then ls -a then cat "filename "
+
+2WmrDFRmJIq3IPxneAaMGhap0pFhF3NJ
+
+
+4-->5
+directory  ke ander hai ye specify karna pada by ./
+
+4oQYVPkxZOOEOO5pTW81FB8j8lxXGUQw
+
+5-->6
+finding out not execuutable files 
+find . ! -executable  
+ find . -size 1033c ---> to find the size  file and then to find the hidden files ls -a 
+HWasnPhtq9AVKe0dmk45nxy20cvUa6EG
+
+
+
+
+
+6 --->7 
+
+apply alll the condition in find and tehn reading the file by cat 
+find / -user bandit7 -group bandit6 -size 33c 2>/dev/null
+
+
+
+morbNTDkSW6jIlUc0ymOdMaLnOlFVAaj
+
+
+7 -->8 
+grep se 
+PASSWORD------>morbNTDkSW6jIlUc0ymOdMaLnOlFVAaj
+
+8 -->9
+sort | uniq -u
+
+dfwvzFQi4mU0wfNbFOe9RoWskMLg7eEc
+
+9-->10
+
+ cat the file unreadable text hai rad kar lo ek h chiz read avbbe hai ]
+4CKMh1JI91bUIZZPXDqGanal4xvAg0JM
+
+
+10 -->  11
+FGUW5ilLVJrxX9kMYMmlN4MgbpfMiqey
+
+base64 -d "filename"
+
+11 --> 12 
+
+dtR173fZKb0RRsDFSGsg2RWnpNVj3qRr
+
+
+
+12-->13 
+cat data.txt | tr 'A-Za-z' 'N-ZA-Mn-za-m'  "deencryptio of rot13  "
+
+
+7x16WNeHIi5YkIhWsfFIqoognUTyj9Q4
+13-->14
+to get password filerst made the temp file then cp then mv then xxd -r -p inputfile outputfile to convert from hexa to binary then too convert binary then  check which compression is applied and then decompressend the file again and again first gzip then bzip2
+rename then uncompress and repeat 
+mv file_name filename.gz /.bz2/.tar
+
+then  gunzip /bunzip2/tar -xf file_name.extention 
+
+
+FO5dwFsc0cbaIiH0h8J2eUks2vdTDwAn
+
+
+ssh key that i got 
+
+
+14 -->15
+find the ssh key by cat sshkey 14 and then make another file by nano and then change permitions by chmod 600 namdit14_key then use the ssh key to enter in the next lavekl by doing ssh -1 bandit14_key bandit14@bandit.labs.overthewire.org -p 2220
+
+
+
+
+
+MU4VWeTyJk8ROof1qqmcBPaLh7lDCPvS 
+the password i got after cd /etc/bandit_pass/bandit14
+
+
+bandit14@bandit:~$ ls
+bandit14@bandit:~$ cat /etc/bandit_pass/bandit14
+MU4VWeTyJk8ROof1qqmcBPaLh7lDCPvS
+bandit14@bandit:~$ ^C
+bandit14@bandit:~$ ls -l
+total 0
+bandit14@bandit:~$ cd .ssh/
+bandit14@bandit:~/.ssh$ cd ..
+bandit14@bandit:~$ cd etc
+-bash: cd: etc: No such file or directory
+bandit14@bandit:~$ cd ./
+bandit14@bandit:~$
+bandit14@bandit:~$ MU4VWeTyJk8ROof1qqmcBPaLh7lDCPvS
+
+MU4VWeTyJk8ROof1qqmcBPaLh7lDCPvS: command not found
+bandit14@bandit:~$
+bandit14@bandit:~$ EXIT
+EXIT: command not found
+bandit14@bandit:~$ exit
+logout
+Connection to bandit.labs.overthewire.org closed.
+
+
+
+15--->16 
+
+nc  localhost 30000
+just a commmand use to connect to a local host 
+
+
+8xCjnmgoKbGLhHFAZlGE5Tmu4M2tKJQo
+
+16 -->17
+
+
+kSkvUpMQ7lBYyCM4GBPvCvT1BfWRy0Dx
+
+openssl s_client
+connecting to the servere with a secure line 
+
+openssl s_client -connect localhost:30001
+
+
+17--->18
+
+to find out konsa server listning hai 
+
+nmap -p 31000-32000 localhost
+
+
+openssl s_client -connect localhost:31790 testing the active ports 
+
+showing keyupdate 
+then 
+
+printf "kSkvUpMQ7lBYyCM4GBPvCvT1BfWRy0Dx\n" | openssl s_client -connect localhost:31790 -quiet -ign_eof
+
+
+ssh key 
+
+
+
+
+
+
+then making the file by  nano and then giving the permissions then by chmod and then connect to baddit17
+
+
+
+18 -->19
+
+diff pasword.old password.new 
+
+x2gLTTjFwMOhQ8oWNbMN362QKxfRqGlO
+
+$ diff passwords.old passwords.new
+42c42
+< pGozC8kOHLkBMOaL0ICPvLV1IjQ5F1VA
+---
+> x2gLTTjFwMOhQ8oWNbMN362QKxfRqGlO
+bandit17@bandit:~$ ^C
+
+
+
+19-->20
+
+cGWpMaKXVwDUNgPAVJbWYuGHVn9zl3j8
+
+
+
+too get this we need to write inline funtion  and execute it at once ssh bandit18@bandit.labs.overthewire.org -p 2220 cat "readme"
+
+
+20 --->21 
+
+to get the password the password is stored in as a userid of bandit 20 and  we can access it by the binary file in the home directory by ./bandit-20 cat path 
+
+
+0qXahG8ZjOVMN9Ghs7iOWsCfZyXOUbYO
+
+21 --->22
+
+EeoULMCra2q0dSkYj561DX7s1CpBuOBt
+
+
+starting a localhost on the server by nc -lvp  adn then openting anther terminal and an bandit and then connecting with ./suconnect and then sending the password from the first termina then the password comes 
+
+
+22-->23
+tRae0UfB9v0UzbCdn9cY0gQnds9GF58Q
+
+opened /etc/cron.d then it  ran  /usr/bin/cronjob_bandit22.sh every minnute as bandit22 then opened that script and saw it copies the password from /etc/bandit_pass/bandit22 into a file in /tmp. The script also sets the file permission to readable. I simply opened that file in /tmp and retrieved the password tRae0UfB9v0UzbCdn9cY0gQnds9GF58Q.
+
+23--->24
+8ca319486bfbbc3663ea0fbe81326349
+
+
+I checked the cron jobs in /etc/cron.d and found cronjob_bandit24 running /usr/bin/cronjob_bandit24.sh every minute as bandit24. Reading the script showed it executes files inside /var/spool/bandit24/foo if the owner is bandit23. Since I am bandit23, I placed a script there that copies /etc/bandit_pass/bandit24 to /tmp/pass24. After the cron ran, I read the file and got the password gb8KRRCsshuZXI0tUuR6ypOFjiZbf3G8.
+
+
+0Zf11ioIjMVN551jX3CmStKLYqjk54Ga
+24 --->25
+so we have  the password i just need the 4 digit
+
+
+i used a for loop like start i with 0 and adding 1 to i
+
+Wrong! Please enter the correct current password and pincode. Try again.
+Wrong! Please enter the correct current password and pincode. Try again.
+Wrong! Please enter the correct current password and pincode. Try again.
+Wrong! Please enter the correct current password and pincode. Try again.
+Wrong! Please enter the correct current password and pincode. Try again.
+Wrong! Please enter the correct current password and pincode. Try again.
+Wrong! Please enter the correct current password and pincode. Try again.
+Wrong! Please enter the correct current password and pincode. Try again.
+Wrong! Please enter the correct current password and pincode. Try again.
+Wrong! Please enter the correct current password and pincode. Try again.
+Wrong! Please enter the correct current password and pincode. Try again.
+Correct!
+The password of user bandit25 is iCi86ttT4KSNe1armKiwbQNmB3YJP3q4
