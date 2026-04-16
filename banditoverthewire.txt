@@ -1,34 +1,78 @@
 
 Level1 - ZjLjTmM6FvvyRnrb2rfNWOZOTa6ip5If - 
+ls command used to read the contents of the directory
+readme was found then cat readme to print contents of the readme file 
 Level2 - 263JGJPfgU6LtdEvgfWU1XP5yac29mFx - 
+similar to above just a special case to read the cat command that is when a file with non standard name is present use ./ so cat ./- prints the password
 Level3 -MNk8KNH3Usiio41PRUEoDFPqfxLPlSmx - 
+again a special case to print using the cat command that is when a file with spaces present use "" to use cat command appropriately
 Level4 -2WmrDFRmJIq3IPxneAaMGhap0pFhF3NJ - 
+just go into the inhere directory using the cd command and then use cat .hidden to print the password
 Level5 - 4oQYVPkxZOOEOO5pTW81FB8j8lxXGUQw - 
+in this one go into the inhere directory using the cd command and then you will find many files password is within the file with ASCII text so use the file command with ./* argument so it only prints the information of the files that ./ in their starting we find -file07 to have ASCII text use cat to print the contents of this file
 Level6 - HWasnPhtq9AVKe0dmk45nxy20cvUa6EG - 
+in this challenge various information was given to us about the file in which the password was stored so i used grep command in coujuction with various other commands to find the file in which the password was stored 
 Level7 - morbNTDkSW6jIlUc0ymOdMaLnOlFVAaj - 
+in this challenge again various info was given so just used find command with various flags and information with them to find the exact file path in which the password is hidden 
 Level8 - dfwvzFQi4mU0wfNbFOe9RoWskMLg7eEc - till 8 was easy based on very standard commands
+file in which the password was stored was huge and it was given that password was besides a specific word in the file so used grep inside the file to find the specific word and then it printed the word with the password right next to it
 Level9 - 4CKMh1JI91bUIZZPXDqGanal4xvAg0JM - sort command used after that uniq command 
+uniq command with -u flag prints line that appears unqiuely in a file so used that command to print the flag alongside the sort command to print the password required
 Level10 - FGUW5ilLVJrxX9kMYMmlN4MgbpfMiqey - strings
+used strings on the give data.txt file and it was given that password was alongside some === to pattern so used grep on that === pattern to find the password
 Level11 - dtR173fZKb0RRsDFSGsg2RWnpNVj3qRr - base64
+this was simple bas64 encoding so cat the file to get encoded passoword then used base64 command to get the actual line that was the password
 Level12 - 7x16WNeHIi5YkIhWsfFIqoognUTyj9Q4 - 'A-Za-z' command (very wierd application took some help)
+This was also a encoding decoding problem where each character was translated by certain steps like A was translated to N and Z to M in this way so used tr command to do this translate behavior for the whole expression
 Level13 -FO5dwFsc0cbaIiH0h8J2eUks2vdTDwAnl - repetition of decompressing 
+here i first created a temp file and then used the hexdump command to create hexdump version of the file and then repeadtly used gzip command to get to the version of the file where the password data was clearly visible
 Level14 -MU4VWeTyJk8ROof1qqmcBPaLh7lDCPvS -  ssh key based
+instead of using the password for getting into this level used the sshkey.private present in previous level to get into this level (used the i flag with ssh command)
 Level15- 8xCjnmgoKbGLhHFAZlGE5Tmu4M2tKJQo - used nc to pass to localhost server
+the level stated that password was in a specific file path used that info to get the password and then passed that password to localhost 30000 using the nc command which gave password to next level
 Level16 -kSkvUpMQ7lBYyCM4GBPvCvT1BfWRy0Dx - used openssl to conncent on the port required 
+yes just what i have written above did that to get the password for next level
 Level17 - BMIOFKM7CRSLI97voLp3TD80NAq5exxk - nmap scan through openssl (used quiet flag was stuck in this quiet part where i took some help)
+used nmap that told me only two ports were communicating via ssl and one was doing a echo service (no use to us) and one was doing a unknown service so login in to that port
+annoying part was the usage of quiet flag which i didnt know needed to be used so after i figured that out it just printed me the private key needed to go to the next level
 Level18 - x2gLTTjFwMOhQ8oWNbMN362QKxfRqGlO - 
+here used the diff command between old password and new password file that told me password to previous level and this new level
 Level19 - cGWpMaKXVwDUNgPAVJbWYuGHVn9zl3j8 - just use cat command on etc/...bandit20
 Level20 - 0qXahG8ZjOVMN9Ghs7iOWsCfZyXOUbYO - suconnect based 
+we use nc to start up a server and then use suconnect to send the previous password to the started server which gives us the new password 
 Level21 - EeoULMCra2q0dSkYj561DX7s1CpBuOBt - cat the file for which cron runs in a temp directory 
+first i read the contents of the file in cronjob_bandit22 (as we needed to find the password for the level 22) and then saw that it was writing a something in a tmp type file so when cat from the file i got the password
 Level22 - tRae0UfB9v0UzbCdn9cY0gQnds9GF58Q - 
+similar to above just had to make a target file in which the cron_job would actually write the password after the file was made just needed to wait until the cron job wrote the password in the file i made
 Level23 - 0Zf11ioIjMVN551jX3CmStKLYqjk54Ga - bash script based in this one needed to write a bash script which makes a file in which the password is stored as there is a job running the writes the password 
+this was the bash script - 
+#!/bin/bash
+cat /etc/bandit_pass/bandit24 > /tmp/tmp.lM1#3$c501/password
 Level24 - gb8KRRCsshuZXI0tUuR6ypOFjiZbf3G8 - brute force through all the ports till we reach one that is lisenting
+again a bash script was required - 
+#!/bin/bash
+
+for i in {0000..9999}
+do
+        echo UoMYTrfrBFHyQXmg6gzctqAwOmw1IohZ $i >> possibilities.txt
+done
+
+cat possibilities.txt | nc localhost 30002 > result.txt
+
 Level25 - iCi86ttT4KSNe1armKiwbQNmB3YJP3q4
+this one was complicated as i needed to shorten my terminal and then needed to click on more after opening vim which then let me access the terminal to get the password
 Level26 - (no password)
+this was simple as i just needed to run the command as another user and then cat the file (the same etc type file) from that user to get the password
 Level27 - upsNCc7vzaRDx6oZC6GiR6ERwe1MowGB
+just clone the repo and then cat README in the repo to get the password 
 Level28 - Yz9IpL0sBcCeuG7m9uQFt8ZNpS4HZRcN
+just clone and then go to a different commit version and then do cat README to get the password
 Level29 - 4pT1t5DENaYuqnqvadYs1oE4QLCdjmJ7
+just clone and go to a different branch to get the README in which password is present
 Level30 - qp30ex3VLz5MDG1n91YowTv4Q8l7CDZL
+clone the repo and then use git tag command to see the tag associated with the branch (this was a non trivial step in which i took some help) and then just used show secret command to get the password
 Level31 - fb5S2xb7bRyFmAvQYQGEqsbhVyJqhnDy
+in this i needed to change the text in some file and then git push into the repo but because it was in the .gitignore i needed to git add it with a specific flag and then push it after that it gave me the password
 Level32 - 3O9RfhqyAlVBEZpVb6LYStshZoqoSx5K
+again a non trivial command was used this was a upper case shell and to break out of this uppercase shell i needed to $0 command that put me in the normal shell and then used the same cat etc.. type command to get the password 
 Level33 - tQdtbs5D5i2vJwkO8mEyYEyTL8izoeJ0
